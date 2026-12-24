@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: localhost:8090/products/1
+method: GET
+order: 4173650115759582
