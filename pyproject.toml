@@ -9,8 +9,10 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "fastapi>=0.165.0",
+    "httpx>=0.29.0",
     "pydantic-settings[dotenv]>=2.16.3",
     "pydantic[email]>=2.14.4",
+    "python-jose[cryptography]>=3.4.0",
     "uvicorn[standard]>=0.54.0",
 ]
 

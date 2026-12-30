@@ -1,2 +1,6 @@
 fastapi
 uvicorn
+fastapi
+httpx
+python-jose[cryptography]>=3.4.0
+pydantic
